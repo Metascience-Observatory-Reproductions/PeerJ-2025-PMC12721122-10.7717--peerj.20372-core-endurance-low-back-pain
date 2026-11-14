@@ -1,0 +1,15 @@
+Variable_Name,Description,Data_Type,Units/Scale_Range,Coding_Convention,Instrument_Method
+ID,Participant identifier,Nominal,N/A,Auto-generated numeric code,Internal
+Age,Participant age,Continuous,Years (18–65),Raw value,Self-report
+Gender,Biological sex,Categorical,"0 = Female, 1 = Male",Converted from text,Self-report
+BMI,Body Mass Index,Continuous,kg/m²,Raw value,Height and weight measured
+Duration_Pain_Months,Duration of chronic low back pain,Continuous,Months,Raw value,Self-report
+VAS,Pain intensity,Continuous,0–10,Higher = more intense pain,Visual Analog Scale
+ODI,Disability index,Continuous,0–100%,Higher = more disability,Oswestry Disability Index
+PCS,Pain Catastrophizing Score,Continuous,0–52,Higher = more catastrophizing,Pain Catastrophizing Scale
+FABQ,Fear-Avoidance Beliefs Score,Continuous,0–96,Higher = more avoidance,FABQ questionnaire
+Plank_Endurance_s,Plank hold time,Continuous,Seconds,Raw stopwatch time,Plank test
+Side_Bridge_Endurance_s,Side-bridge hold time,Continuous,Seconds,Raw stopwatch time,Side-bridge test (avg or side specified)
+Back_Extensor_Endurance_s,Back extensor hold time,Continuous,Seconds,Raw stopwatch time,Back extensor test
+TUG_s,Timed Up and Go test time,Continuous,Seconds,Lower = better mobility,TUG test
+5TSTS_s,Five Times Sit-to-Stand test time,Continuous,Seconds,Lower = better mobility,5TSTS test
