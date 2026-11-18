@@ -33,13 +33,28 @@ The article says nowhere that any value was simulated or illustrative; the only 
 
 ```python
 import numpy as np
+
 np.random.seed(42)
-age   = np.random.normal(45.32, 10.54, 136)   # sheet column Age
-bmi   = np.random.normal(26.78, 3.45, 136)    # BMI
-dur   = np.random.normal(24.31, 8.67, 136)    # Duration_Pain_Months
-# ... VAS, ODI, PCS, FABQ, Plank, Side_Bridge, Back_Extensor, TUG, 5TSTS in sheet order ...
-tst   = np.random.normal(11.45, 2.12, 136)    # 5TSTS_s
+N = 136
+age   = np.random.normal(45.32, 10.54, N)   # sheet column Age
+bmi   = np.random.normal(26.78, 3.45, N)    # BMI
+dur   = np.random.normal(24.31, 8.67, N)    # Duration_Pain_Months
+vas   = np.random.normal(5.45, 2.34, N)     # VAS
+odi   = np.random.normal(35.21, 12.56, N)   # ODI
+pcs   = np.random.normal(21.45, 6.32, N)    # PCS
+fabq  = np.random.normal(23.12, 7.48, N)    # FABQ
+plank = np.random.normal(47.89, 15.67, N)   # Plank_Endurance_s
+side  = np.random.normal(35.23, 12.45, N)   # Side_Bridge_Endurance_s
+back  = np.random.normal(70.15, 18.34, N)   # Back_Extensor_Endurance_s
+tug   = np.random.normal(8.32, 1.67, N)     # TUG_s
+tst   = np.random.normal(11.45, 2.12, N)    # 5TSTS_s
 # the sheet holds np.round(x, 2); Gender is not a draw
+columns = {"Age": age, "BMI": bmi, "Duration_Pain_Months": dur, "VAS": vas, "ODI": odi,
+           "PCS": pcs, "FABQ": fabq, "Plank_Endurance_s": plank,
+           "Side_Bridge_Endurance_s": side, "Back_Extensor_Endurance_s": back,
+           "TUG_s": tug, "5TSTS_s": tst}
+for name, x in columns.items():
+    print(name, np.round(x, 2)[:3])
 ```
 
 - Twelve consecutive blocks of 136 normal draws, with no gap and no skipped draws; the `Gender` column sits between Age and BMI in the sheet but takes nothing from the stream.
