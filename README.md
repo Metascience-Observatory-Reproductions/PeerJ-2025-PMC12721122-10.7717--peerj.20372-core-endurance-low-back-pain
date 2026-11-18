@@ -90,7 +90,7 @@ Published (sheet) and generated (rounded to 2 decimals as printed) for the first
 ## Not explained
 
 - **Gender** (136 cells): no generator output found (observation 2); its 65/71 split equals Table 1's counts.
-- **Tables 2–4 and the six Results correlations** do not follow from the sheet (observations 4–8), and the screen found no generator match in the article's four tables (`screen/run_meta.json`: 0 hits). Where their numbers come from is not known.
+- **Tables 2–4 and the six Results correlations** do not follow from the sheet (observations 4–8), and the screen found no generator match in the article's four tables (the screen's run record: 0 hits). Where their numbers come from is not known.
 - **Order of writing.** It is not known whether Table 1 or the sheet came first.
 - **R.** The Methods name "SPSS (version 24) and R software (version 4.2)". R's `rnorm` uses a different algorithm, so the stream is not R's; no `replay.R` is provided.
 
@@ -195,7 +195,6 @@ cover the rest of the reproduction.
 | `replay.py` | regenerates the 12 numeric columns with NumPy, compares every cell, writes `compare.csv`; exits non-zero on any mismatch |
 | `compare.csv` | published, exact generated value and difference per numeric cell |
 | `checks.py` | the supporting observations above (needs NumPy and SciPy) |
-| `screen/run_meta.json` | the screen's run record |
 | `requirements.txt` | `numpy`, `scipy` |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, and the `compare.csv` they write |
 
