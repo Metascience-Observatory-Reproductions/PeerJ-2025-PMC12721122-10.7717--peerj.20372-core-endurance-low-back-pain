@@ -11,6 +11,10 @@
 
 Reddy R. S., Alshahrani M. S., Alnakhli H. H., Alkhamis B. A., Koura G. M., Mukherjee D., Alqhtani R. S., Alyazedi F. M., Al Mukhid A. F., Alhudiry S. A. M. "Core muscle endurance and psychosocial factors affecting functional mobility in chronic low back pain: cross-sectional results." *PeerJ* 13, e20372 (2025). DOI: [10.7717/peerj.20372](https://doi.org/10.7717/peerj.20372). [Europe PMC](https://europepmc.org/article/PMC/PMC12721122).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Supplemental Information 1, "Raw Data with Metadata" (`peerj-13-20372-s001.xlsx`), has three sheets. `Raw_Data` holds 136 rows and 13 columns (Gender plus the 12 numeric columns of Table 1); `Metadata` and `README` describe them. They are transcribed unchanged into the two CSV files listed under Files.
@@ -205,7 +209,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The Deanship of Research and Graduate Studies at King Khalid University funded this work through large group research under grant number RGP. 2/22/46. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
